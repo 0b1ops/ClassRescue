@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # ClassRescue
 
 ClassRescue helps a college timetable coordinator respond to unexpected faculty absences or room outages in everyday language. It finds affected classes, repairs today's schedule without creating clashes, explains each change, and generates a student notice.
@@ -44,3 +45,6 @@ ClassRescue helps a college timetable coordinator respond to unexpected faculty 
 =======
 # Classrescue
 >>>>>>> cab530454dee606706dd2e12560211e496a62154
+=======
+# ClassRescue
+>>>>>>> 0b1ops/main
